@@ -24,7 +24,7 @@ pip install mlflow
 
 ## الكلمات اللي بتضيفها
 
-**1808 عنصراً عربياً** (الدوال: 1202، الثوابت: 606).
+**1782 عنصراً عربياً** (الدوال: 1178، الثوابت: 604).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -686,30 +686,6 @@ pip install mlflow
 | `تدفق_مل_ستور_تراكينج_ملف_ستور_ملف_ستور_ضبط_تاج` | `mlflow.store.tracking.file_store.FileStore.set_tag` | دالة |
 | `تدفق_مل_ستور_تراكينج_ملف_ستور_ملف_ستور_ضبط_يكسبيريمينت_تاج` | `mlflow.store.tracking.file_store.FileStore.set_experiment_tag` | دالة |
 | `تدفق_مل_ستور_تراكينج_ملف_ستور_ملف_ستور_قائمة_يكسبيريمينتس` | `mlflow.store.tracking.file_store.FileStore.list_experiments` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_0_ا_8213491_ا_أسقط_دوبليكات_كيليد_كونسترينت_دونجراد` | `mlflow.store.db_migrations.versions.0a8213491aaa_drop_duplicate_killed_constraint.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_0_ا_8213491_ا_أسقط_دوبليكات_كيليد_كونسترينت_وبجراد` | `mlflow.store.db_migrations.versions.0a8213491aaa_drop_duplicate_killed_constraint.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_181_ف_10493468_الو_نولس_فور_متري_قيم_دونجراد` | `mlflow.store.db_migrations.versions.181f10493468_allow_nulls_for_metric_values.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_181_ف_10493468_الو_نولس_فور_متري_قيم_وبجراد` | `mlflow.store.db_migrations.versions.181f10493468_allow_nulls_for_metric_values.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_27_ا_6_ا_02_د_2_كف_1_أضف_موديل_فيرسيون_تاجس_تابل_دونجراد` | `mlflow.store.db_migrations.versions.27a6a02d2cf1_add_model_version_tags_table.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_27_ا_6_ا_02_د_2_كف_1_أضف_موديل_فيرسيون_تاجس_تابل_وبجراد` | `mlflow.store.db_migrations.versions.27a6a02d2cf1_add_model_version_tags_table.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_2_ب_4_د_017_ا_5_ي_9_ب_أضف_موديل_ريجيستري_تابليس_إلى_دب_دونجراد` | `mlflow.store.db_migrations.versions.2b4d017a5e9b_add_model_registry_tables_to_db.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_2_ب_4_د_017_ا_5_ي_9_ب_أضف_موديل_ريجيستري_تابليس_إلى_دب_وبجراد` | `mlflow.store.db_migrations.versions.2b4d017a5e9b_add_model_registry_tables_to_db.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_39_د_1_ك_3_بي_5_ف_05_أضف_هل_نان_كونسترينت_فور_ميتريكس_تابليس_يف_نيسيساري_دونجراد` | `mlflow.store.db_migrations.versions.39d1c3be5f05_add_is_nan_constraint_for_metrics_tables_if_necessary.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_39_د_1_ك_3_بي_5_ف_05_أضف_هل_نان_كونسترينت_فور_ميتريكس_تابليس_يف_نيسيساري_وبجراد` | `mlflow.store.db_migrations.versions.39d1c3be5f05_add_is_nan_constraint_for_metrics_tables_if_necessary.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_451_ايب_31_د_03_أضف_متري_ستيب_دونجراد` | `mlflow.store.db_migrations.versions.451aebb31d03_add_metric_step.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_451_ايب_31_د_03_أضف_متري_ستيب_وبجراد` | `mlflow.store.db_migrations.versions.451aebb31d03_add_metric_step.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_728_د_730_ب_5_يبد_أضف_ريجيستيريد_موديل_تاجس_تابل_دونجراد` | `mlflow.store.db_migrations.versions.728d730b5ebd_add_registered_model_tags_table.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_728_د_730_ب_5_يبد_أضف_ريجيستيريد_موديل_تاجس_تابل_وبجراد` | `mlflow.store.db_migrations.versions.728d730b5ebd_add_registered_model_tags_table.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_7_اك_759974_اد_8_حدّث_شغّل_تاجس_ويث_لارجير_حد_دونجراد` | `mlflow.store.db_migrations.versions.7ac759974ad8_update_run_tags_with_larger_limit.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_7_اك_759974_اد_8_حدّث_شغّل_تاجس_ويث_لارجير_حد_وبجراد` | `mlflow.store.db_migrations.versions.7ac759974ad8_update_run_tags_with_larger_limit.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_84291_ف_40_ا_231_أضف_شغّل_لينك_إلى_موديل_فيرسيون_دونجراد` | `mlflow.store.db_migrations.versions.84291f40a231_add_run_link_to_model_version.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_84291_ف_40_ا_231_أضف_شغّل_لينك_إلى_موديل_فيرسيون_وبجراد` | `mlflow.store.db_migrations.versions.84291f40a231_add_run_link_to_model_version.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_89_د_4_ب_8295536_إنشاء_لاتيست_ميتريكس_تابل_دونجراد` | `mlflow.store.db_migrations.versions.89d4b8295536_create_latest_metrics_table.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_89_د_4_ب_8295536_إنشاء_لاتيست_ميتريكس_تابل_وبجراد` | `mlflow.store.db_migrations.versions.89d4b8295536_create_latest_metrics_table.upgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_90_ي_64_ك_465722_ميجرات_وسير_كولومن_إلى_تاجس_دونجراد` | `mlflow.store.db_migrations.versions.90e64c465722_migrate_user_column_to_tags.downgrade` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_90_ي_64_ك_465722_ميجرات_وسير_كولومن_إلى_تاجس_سقل_تاج` | `mlflow.store.db_migrations.versions.90e64c465722_migrate_user_column_to_tags.SqlTag` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_90_ي_64_ك_465722_ميجرات_وسير_كولومن_إلى_تاجس_سقل_شغّل` | `mlflow.store.db_migrations.versions.90e64c465722_migrate_user_column_to_tags.SqlRun` | دالة |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_90_ي_64_ك_465722_ميجرات_وسير_كولومن_إلى_تاجس_وبجراد` | `mlflow.store.db_migrations.versions.90e64c465722_migrate_user_column_to_tags.upgrade` | دالة |
 | `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_ا_8_ك_4_ا_736_بد_6_الو_نولس_فور_شغّل_يد_دونجراد` | `mlflow.store.db_migrations.versions.a8c4a736bde6_allow_nulls_for_run_id.downgrade` | دالة |
 | `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_ا_8_ك_4_ا_736_بد_6_الو_نولس_فور_شغّل_يد_وبجراد` | `mlflow.store.db_migrations.versions.a8c4a736bde6_allow_nulls_for_run_id.upgrade` | دالة |
 | `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_بد_07_ف_7_ي_963_ك_5_إنشاء_فهرس_عند_شغّل_ويد_دونجراد` | `mlflow.store.db_migrations.versions.bd07f7e963c5_create_index_on_run_uuid.downgrade` | دالة |
@@ -1598,8 +1574,6 @@ pip install mlflow
 | `تدفق_مل_ستور_دب_دب_أنواع_MYSQL` | `mlflow.store.db.db_types.MYSQL` | ثابت |
 | `تدفق_مل_ستور_دب_دب_أنواع_بوستجريس` | `mlflow.store.db.db_types.POSTGRES` | ثابت |
 | `تدفق_مل_ستور_دب_دب_أنواع_سقليت` | `mlflow.store.db.db_types.SQLITE` | ثابت |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_2_ب_4_د_017_ا_5_ي_9_ب_أضف_موديل_ريجيستري_تابليس_إلى_دب_STAGE_NONE` | `mlflow.store.db_migrations.versions.2b4d017a5e9b_add_model_registry_tables_to_db.STAGE_NONE` | ثابت |
-| `تدفق_مل_ستور_دب_ميجراتيونس_فيرسيونس_90_ي_64_ك_465722_ميجرات_وسير_كولومن_إلى_تاجس_ملفلو_USER` | `mlflow.store.db_migrations.versions.90e64c465722_migrate_user_column_to_tags.MLFLOW_USER` | ثابت |
 | `تدفق_مل_ستور_دب_وتيلس_BAD_ريكويست` | `mlflow.store.db.utils.BAD_REQUEST` | ثابت |
 | `تدفق_مل_ستور_دب_وتيلس_MAX_RETRY_COUNT` | `mlflow.store.db.utils.MAX_RETRY_COUNT` | ثابت |
 | `تدفق_مل_ستور_دب_وتيلس_سقليت` | `mlflow.store.db.utils.SQLITE` | ثابت |
